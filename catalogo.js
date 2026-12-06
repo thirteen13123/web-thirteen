@@ -1,4 +1,4 @@
-const SHEET_CSV_URL = "PEGA_AQUI_TU_ENLACE_2PACX_CON_OUTPUT_CSV";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTwlmj7Hl73ngweDdlFy1GM6_TXNSmR44qO60oLUxXb2f7Y3loiISN_Z-s9EK_yW7fX68YptXjxMlHs/pub?output=csv";
 
 function parsearCSV(texto) {
   const filas = [];
@@ -91,6 +91,6 @@ async function renderizarCatalogo(contenedorId, opciones = {}) {
       `;
     }).join("");
   } catch (err) {
-    contenedor.innerHTML = `<p style="color:#DC2626; font-size:0.9rem;">Error cargando el catálogo desde Google Sheets. Verifica que la hoja esté publicada como CSV.</p>`;
+    contenedor.innerHTML = `<p style="color:#DC2626; font-size:0.9rem;">Error cargando el catálogo desde Google Sheets.</p>`;
   }
 }
