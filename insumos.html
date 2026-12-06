@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insumos de Fibra y Redes — thirteen</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23020B1C'/%3E%3Cg fill='%23FFFFFF'%3E%3Crect x='18' y='16' width='64' height='14'/%3E%3Crect x='30' y='30' width='14' height='54'/%3E%3Cpolygon points='51,37 77,37 84,44 84,54 78,60 84,66 84,77 77,84 51,84 51,71 70,71 70,65 58,65 58,55 70,55 70,49 51,49'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .product-media img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; display: block; }
+    .status-pill { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 99px; margin-bottom: 0.5rem; text-transform: uppercase; letter-spacing: 0.04em; }
+    .status-ok { background: #DCFCE7; color: #166534; }
+    .status-out { background: #FEE2E2; color: #991B1B; }
+    .item-agotado { opacity: 0.72; }
+    .item-agotado .card-action { pointer-events: none; opacity: 0.5; }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="topbar-inner">
+      <span>Puerto Ordaz, Edo. Bolívar · Venta al mayor y detal de insumos de red</span>
+      <div class="topbar-links">
+        <a href="https://instagram.com/thirteenonetwothree_" target="_blank">@thirteenonetwothree_</a>
+        <a href="mailto:kenc1783716@gmail.com">kenc1783716@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="brand">
+        <svg width="34" height="34" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100" height="100" rx="16" fill="#020B1C"/>
+          <g fill="#FFFFFF">
+            <rect x="18" y="16" width="64" height="14"/>
+            <rect x="30" y="30" width="14" height="54"/>
+            <polygon points="51,37 77,37 84,44 84,54 78,60 84,66 84,77 77,84 51,84 51,71 70,71 70,65 58,65 58,55 70,55 70,49 51,49"/>
+          </g>
+        </svg>
+        <span class="brand-wordmark">thirteen</span>
+      </a>
+
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="ftth.html">Despliegue FTTH</a>
+        <a href="insumos.html" class="active">Insumos de Fibra</a>
+        <a href="web.html">Desarrollo Web</a>
+        <a href="https://wa.me/584220348982" target="_blank" class="nav-cta">WhatsApp Directo</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero-banner">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">Suministro Técnico · Ciudad Guayana</span>
+        <h1>Insumos de fibra óptica y equipamiento de red.</h1>
+        <p>Carretes drop, cajas NAP, conectores rápidos y equipos de red con disponibilidad inmediata y cotización directa por WhatsApp.</p>
+        <div class="hero-actions">
+          <a href="https://wa.me/584220348982?text=Hola%20Thirteen,%20quiero%20cotizar%20insumos%20de%20fibra%20y%20red" target="_blank" class="btn btn-white">Cotizar por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg style="width:100%; height:270px; padding:1.5rem;" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="20" width="380" height="180" rx="10" stroke="rgba(255,255,255,0.16)"/>
+          <circle cx="42" cy="40" r="4" fill="#EF4444"/><circle cx="56" cy="40" r="4" fill="#F59E0B"/><circle cx="70" cy="40" r="4" fill="#10B981"/>
+          <line x1="20" y1="56" x2="400" y2="56" stroke="rgba(255,255,255,0.12)"/>
+          <text x="42" y="88" fill="#93C5FD" font-family="monospace" font-size="12">&lt;stock location="Puerto Ordaz" mode="mayor-detal" /&gt;</text>
+          <text x="42" y="118" fill="#FFFFFF" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="600">Fibra Drop · Cajas NAP · SC/APC · MikroTik</text>
+          <text x="42" y="148" fill="#94A3B8" font-family="Inter, sans-serif" font-size="12">Entrega local coordinada · Atención directa en línea</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="section-header">
+      <div>
+        <h2>Catálogo en Inventario</h2>
+        <p>Actualiza disponibilidad o productos desde el arreglo <code>inventario</code> al final del archivo.</p>
+      </div>
+    </div>
+
+    <div id="catalogo-grid" class="product-grid"></div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© 2026 thirteen · Puerto Ordaz, Edo. Bolívar, Venezuela.</span>
+      <div class="footer-links">
+        <a href="https://wa.me/584220348982" target="_blank">+58 422-0348982</a>
+        <a href="mailto:kenc1783716@gmail.com">kenc1783716@gmail.com</a>
+        <a href="https://instagram.com/thirteenonetwothree_" target="_blank">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Edita aquí: disponible: true (en stock) | disponible: false (agotado)
+    const inventario = [
+      {
+        nombre: "Carrete Fibra Drop G.657.A2 (1000m / 2000m)",
+        imagen: "assets/carrete-fibra.jpg",
+        etiqueta: "Fibra Óptica",
+        descripcion: "Fibra drop monomodo de baja pérdida por curvatura para tendidos de última milla y acometidas.",
+        disponible: true
+      },
+      {
+        nombre: "Caja NAP IP65 (8 y 16 Puertos)",
+        imagen: "assets/caja-nap.jpg",
+        etiqueta: "Distribución Óptica",
+        descripcion: "Caja de distribución externa sellada para splitters PLC y adaptadores SC/APC.",
+        disponible: true
+      },
+      {
+        nombre: "Conectores Rápidos SC/APC y SC/UPC",
+        imagen: "assets/conectores-sc.jpg",
+        etiqueta: "Conectorización",
+        descripcion: "Conectores mecánicos de baja atenuación para terminación en campo y rosetas ópticas.",
+        disponible: true
+      },
+      {
+        nombre: "Routers MikroTik, ONUs y Dual Band",
+        imagen: "assets/mikrotik-router.jpg",
+        etiqueta: "Enrutamiento & CPE",
+        descripcion: "Equipos RouterOS, ONUs y routers inalámbricos para enlaces y clientes.",
+        disponible: true
+      },
+      {
+        nombre: "Antenas Enlace 5AC (Ubiquiti / CPE)",
+        imagen: "assets/antena-enlace.jpg",
+        etiqueta: "Enlaces 5 GHz",
+        descripcion: "Equipos inalámbricos para enlaces punto a punto y estaciones de abonado.",
+        disponible: true
+      }
+    ];
+
+    const grid = document.getElementById("catalogo-grid");
+    grid.innerHTML = inventario.map(item => {
+      const estadoClass = item.disponible ? "status-ok" : "status-out";
+      const estadoTexto = item.disponible ? "Disponible" : "Agotado";
+      const cardClass = item.disponible ? "product-card" : "product-card item-agotado";
+      const waUrl = `https://wa.me/584220348982?text=${encodeURIComponent(`Hola Thirteen, quiero cotizar: ${item.nombre}`)}`;
+      const btnText = item.disponible ? "Cotizar por WhatsApp →" : "Agotado temporalmente";
+
+      return `
+        <article class="${cardClass}">
+          <div>
+            <div class="product-media">
+              <img src="${item.imagen}" alt="${item.nombre}" onerror="this.style.display='none';">
+            </div>
+            <span class="status-pill ${estadoClass}">${estadoTexto}</span>
+            <span class="badge-stock">${item.etiqueta}</span>
+            <h3>${item.nombre}</h3>
+            <p>${item.descripcion}</p>
+          </div>
+          <a href="${waUrl}" target="_blank" class="card-action">${btnText}</a>
+        </article>
+      `;
+    }).join("");
+  </script>
+  <script src="asistente.js"></script>
+</body>
+</html>
