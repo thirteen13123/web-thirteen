@@ -1,4 +1,5 @@
-const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTwlmj7Hl73ngweDdlFy1GM6_TXNSmR44qO60oLUxXb2f7Y3loiISN_Z-s9EK_yW7fX68YptXjxMlHs/pub?output=csv";
+const SHEET_ID = "1uTrpZ4yxtv-5EoYD7T7v7QZDye9UB5Nb5FPxlfqWBRc";
+const SHEET_CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Hoja%201`;
 
 function parsearCSV(texto) {
   const filas = [];
@@ -30,8 +31,7 @@ let cacheCatalogo = null;
 
 async function obtenerCatalogo() {
   if (cacheCatalogo) return cacheCatalogo;
-  const separador = SHEET_CSV_URL.includes("?") ? "&" : "?";
-  const res = await fetch(SHEET_CSV_URL + separador + "t=" + Date.now());
+  const res = await fetch(SHEET_CSV_URL);
   if (!res.ok) throw new Error("No se pudo leer el Google Sheet");
   const csv = await res.text();
   cacheCatalogo = parsearCSV(csv);
