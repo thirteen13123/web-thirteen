@@ -2,15 +2,17 @@
 
 :root {
   --navy-deep: #020B1C;
-  --navy-card: #071A3E;
+  --navy-mid: #081E4A;
+  --navy-card: #0B2559;
   --accent-blue: #006FFF;
-  --bg-page: #FFFFFF;
-  --bg-soft: #F5F7FA;
-  --bg-soft-hover: #EBEEF3;
+  --accent-cyan: #00B4D8;
+  --bg-page: #F8FAFC;
+  --bg-soft: #EEF4FF;
+  --bg-soft-hover: #E0ECFF;
   --text-dark: #0A111F;
-  --text-muted: #526077;
-  --border-light: #E2E8F0;
-  --border-strong: #CBD5E1;
+  --text-muted: #475569;
+  --border-light: #CBD5E1;
+  --border-strong: #93C5FD;
   --radius-sm: 8px;
   --radius-md: 12px;
 }
@@ -29,6 +31,8 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  animation: t13FadeIn 0.25s ease-out;
+  transition: opacity 0.18s ease, transform 0.18s ease;
 }
 
 h1, h2, h3, .brand-wordmark, .metric {
@@ -36,12 +40,12 @@ h1, h2, h3, .brand-wordmark, .metric {
   letter-spacing: -0.025em;
 }
 
-/* Barra superior de utilidad (Estilo FS.com) */
+/* Barra superior oscura con acento azul */
 .topbar {
-  background-color: var(--bg-soft);
-  border-bottom: 1px solid var(--border-light);
+  background-color: var(--navy-deep);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.22);
   font-size: 0.78rem;
-  color: var(--text-muted);
+  color: #CBD5E1;
 }
 
 .topbar-inner {
@@ -61,21 +65,23 @@ h1, h2, h3, .brand-wordmark, .metric {
 }
 
 .topbar-links a {
-  color: var(--text-muted);
+  color: #7DD3FC;
   text-decoration: none;
+  font-weight: 500;
 }
 
 .topbar-links a:hover {
-  color: var(--text-dark);
+  color: #FFFFFF;
 }
 
-/* Header principal blanco */
+/* Header principal con borde azul sutil */
 header {
-  background: var(--bg-page);
-  border-bottom: 1px solid var(--border-light);
+  background: #FFFFFF;
+  border-bottom: 2px solid #E2E8F0;
   position: sticky;
   top: 0;
   z-index: 100;
+  box-shadow: 0 4px 16px rgba(2, 11, 28, 0.04);
 }
 
 .nav-container {
@@ -125,23 +131,26 @@ nav a:hover, nav a.active {
 }
 
 .nav-cta {
-  background: var(--navy-deep);
+  background: linear-gradient(135deg, var(--accent-blue), #0051CC);
   color: #FFFFFF !important;
-  padding: 0.55rem 1.1rem !important;
+  padding: 0.55rem 1.15rem !important;
   border-radius: var(--radius-sm);
   border-bottom: none !important;
   font-size: 0.85rem;
   font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0, 111, 255, 0.28);
 }
 
 .nav-cta:hover {
-  background: var(--accent-blue);
+  background: var(--navy-deep);
+  box-shadow: 0 4px 12px rgba(2, 11, 28, 0.25);
 }
 
-/* Banner Hero Panorámico (Estilo FS.com / Ubiquiti) */
+/* Banner Hero Panorámico con degradado vibrante */
 .hero-banner {
-  background-color: var(--navy-deep);
+  background: radial-gradient(circle at 82% 25%, #0047B3 0%, var(--navy-mid) 45%, var(--navy-deep) 100%);
   color: #FFFFFF;
+  border-bottom: 3px solid var(--accent-blue);
 }
 
 .hero-inner {
@@ -158,10 +167,15 @@ nav a:hover, nav a.active {
   display: inline-block;
   font-family: 'Space Grotesk', sans-serif;
   font-size: 0.75rem;
+  font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #93C5FD;
-  margin-bottom: 0.9rem;
+  color: #38BDF8;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  padding: 0.28rem 0.75rem;
+  border-radius: 99px;
+  margin-bottom: 1rem;
 }
 
 .hero-banner h1 {
@@ -172,7 +186,7 @@ nav a:hover, nav a.active {
 }
 
 .hero-banner p {
-  color: #CBD5E1;
+  color: #E2E8F0;
   font-size: 1.02rem;
   max-width: 540px;
   margin-bottom: 1.85rem;
@@ -188,7 +202,7 @@ nav a:hover, nav a.active {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.72rem 1.35rem;
+  padding: 0.75rem 1.4rem;
   font-size: 0.9rem;
   font-weight: 600;
   border-radius: var(--radius-sm);
@@ -197,28 +211,32 @@ nav a:hover, nav a.active {
 }
 
 .btn-white {
-  background: #FFFFFF;
-  color: var(--navy-deep);
+  background: var(--accent-blue);
+  color: #FFFFFF;
+  box-shadow: 0 6px 18px rgba(0, 111, 255, 0.38);
 }
 
 .btn-white:hover {
-  background: #E2E8F0;
+  background: #2584FF;
+  transform: translateY(-1px);
 }
 
 .btn-outline-light {
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(125, 211, 252, 0.5);
+  background: rgba(255, 255, 255, 0.06);
   color: #FFFFFF;
 }
 
 .btn-outline-light:hover {
-  border-color: #FFFFFF;
-  background: rgba(255, 255, 255, 0.08);
+  border-color: #38BDF8;
+  background: rgba(56, 189, 248, 0.16);
 }
 
-/* Visual del Hero con soporte automático de foto real + fallback SVG */
+/* Visual del Hero con marco luminoso */
 .hero-visual {
   background: var(--navy-card);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
   border-radius: var(--radius-md);
   overflow: hidden;
   min-height: 270px;
@@ -235,10 +253,10 @@ nav a:hover, nav a.active {
   display: block;
 }
 
-/* Tira de categorías con íconos lineales (Estilo FS.com) */
+/* Tira de categorías con fondo azul hielo */
 .category-strip {
-  border-bottom: 1px solid var(--border-light);
-  background: var(--bg-page);
+  border-bottom: 1px solid #DBEAFE;
+  background: linear-gradient(180deg, #EFF6FF 0%, #FFFFFF 100%);
 }
 
 .category-grid {
@@ -256,21 +274,30 @@ nav a:hover, nav a.active {
   align-items: center;
   text-align: center;
   gap: 0.55rem;
-  padding: 0.75rem 0.5rem;
+  padding: 0.85rem 0.5rem;
   text-decoration: none;
-  color: var(--text-dark);
-  border-bottom: 2px solid transparent;
+  color: var(--navy-deep);
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-sm);
   transition: all 0.15s;
+}
+
+.cat-item svg {
+  color: var(--accent-blue);
 }
 
 .cat-item:hover {
   color: var(--accent-blue);
-  border-bottom-color: var(--accent-blue);
+  border-color: var(--accent-blue);
+  background: #F0F7FF;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 111, 255, 0.1);
 }
 
 .cat-item span {
   font-size: 0.82rem;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 /* Contenedor principal de secciones */
@@ -291,13 +318,16 @@ nav a:hover, nav a.active {
 }
 
 .section-header h2 {
-  font-size: 1.65rem;
+  font-size: 1.7rem;
   color: var(--navy-deep);
+  border-left: 4px solid var(--accent-blue);
+  padding-left: 0.75rem;
 }
 
 .section-header p {
   color: var(--text-muted);
   font-size: 0.95rem;
+  margin-top: 0.25rem;
 }
 
 .link-more {
@@ -311,7 +341,7 @@ nav a:hover, nav a.active {
   text-decoration: underline;
 }
 
-/* Tarjetas estilo Ubiquiti / FS.com */
+/* Tarjetas con contraste blanco sobre fondo claro y acento azul */
 .product-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
@@ -319,26 +349,29 @@ nav a:hover, nav a.active {
 }
 
 .product-card {
-  background: var(--bg-soft);
-  border: 1px solid var(--border-light);
+  background: #FFFFFF;
+  border: 1px solid #DCE6F7;
+  border-top: 3px solid var(--accent-blue);
   border-radius: var(--radius-md);
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  transition: background 0.15s, border-color 0.15s, transform 0.15s;
+  box-shadow: 0 6px 20px rgba(2, 11, 28, 0.04);
+  transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s;
 }
 
 .product-card:hover {
-  background: var(--bg-soft-hover);
-  border-color: var(--border-strong);
+  border-color: var(--accent-blue);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 111, 255, 0.12);
 }
 
 .product-media {
-  height: 155px;
-  background: #FFFFFF;
+  height: 165px;
+  background: var(--bg-soft);
   border-radius: var(--radius-sm);
-  border: 1px solid var(--border-light);
+  border: 1px solid #DBEAFE;
   margin-bottom: 1.15rem;
   display: flex;
   align-items: center;
@@ -356,9 +389,10 @@ nav a:hover, nav a.active {
   display: inline-block;
   font-size: 0.72rem;
   font-weight: 600;
-  color: #047857;
+  color: #065F46;
   background: #D1FAE5;
-  padding: 0.18rem 0.55rem;
+  border: 1px solid #6EE7B7;
+  padding: 0.2rem 0.6rem;
   border-radius: 99px;
   margin-bottom: 0.6rem;
 }
@@ -367,9 +401,10 @@ nav a:hover, nav a.active {
   display: inline-block;
   font-size: 0.72rem;
   font-weight: 600;
-  color: var(--navy-deep);
-  background: #E0E7FF;
-  padding: 0.18rem 0.55rem;
+  color: #0051CC;
+  background: #DBEAFE;
+  border: 1px solid #93C5FD;
+  padding: 0.2rem 0.6rem;
   border-radius: 99px;
   margin-bottom: 0.6rem;
 }
@@ -390,11 +425,11 @@ nav a:hover, nav a.active {
   display: inline-block;
   width: 100%;
   text-align: center;
-  padding: 0.6rem 1rem;
-  background: #FFFFFF;
-  border: 1px solid var(--border-strong);
+  padding: 0.65rem 1rem;
+  background: var(--bg-soft);
+  border: 1px solid #BFDBFE;
   border-radius: var(--radius-sm);
-  color: var(--navy-deep);
+  color: var(--accent-blue);
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
@@ -402,29 +437,29 @@ nav a:hover, nav a.active {
 }
 
 .card-action:hover {
-  background: var(--navy-deep);
+  background: var(--accent-blue);
   color: #FFFFFF;
-  border-color: var(--navy-deep);
+  border-color: var(--accent-blue);
 }
 
-/* Footer limpio */
+/* Footer oscuro con identidad de marca */
 footer {
-  background: var(--bg-soft);
-  border-top: 1px solid var(--border-light);
+  background: var(--navy-deep);
+  border-top: 3px solid var(--accent-blue);
   margin-top: auto;
 }
 
 .footer-inner {
   max-width: 1220px;
   margin: 0 auto;
-  padding: 2rem 1.5rem;
+  padding: 2.2rem 1.5rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 1rem;
   font-size: 0.85rem;
-  color: var(--text-muted);
+  color: #CBD5E1;
 }
 
 .footer-links {
@@ -434,13 +469,13 @@ footer {
 }
 
 .footer-links a {
-  color: var(--text-dark);
+  color: #7DD3FC;
   text-decoration: none;
   font-weight: 500;
 }
 
 .footer-links a:hover {
-  color: var(--accent-blue);
+  color: #FFFFFF;
 }
 
 @media (max-width: 860px) {
@@ -450,18 +485,18 @@ footer {
   }
 }
 
-/* Widget Asistente Técnico T13 */
+/* Widget Asistente Técnico T13 (elevado sobre badge de Netlify) */
 .t13-fab {
   position: fixed;
-  bottom: 22px;
+  bottom: 72px;
   right: 22px;
   width: 54px;
   height: 54px;
   border-radius: 50%;
-  background: var(--navy-deep);
+  background: linear-gradient(135deg, var(--accent-blue), var(--navy-deep));
   color: #FFFFFF;
-  border: 1px solid rgba(255,255,255,0.18);
-  box-shadow: 0 8px 24px rgba(2,11,28,0.25);
+  border: 2px solid #7DD3FC;
+  box-shadow: 0 8px 24px rgba(0, 111, 255, 0.35);
   cursor: pointer;
   display: flex;
   align-items: center;
@@ -469,14 +504,14 @@ footer {
   z-index: 999;
   transition: transform 0.15s, background 0.15s;
 }
-.t13-fab:hover { transform: scale(1.05); background: var(--accent-blue); }
+.t13-fab:hover { transform: scale(1.06); background: var(--accent-blue); }
 .t13-fab-logo { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1rem; }
-.t13-fab .t13-dot { position: absolute; top: 4px; right: 4px; }
+.t13-fab .t13-dot { position: absolute; top: 3px; right: 3px; }
 .t13-dot { width: 9px; height: 9px; background: #10B981; border-radius: 50%; display: inline-block; }
 
 .t13-chat-box {
   position: fixed;
-  bottom: 88px;
+  bottom: 136px;
   right: 22px;
   width: 350px;
   max-width: calc(100vw - 44px);
@@ -484,64 +519,4 @@ footer {
   background: #FFFFFF;
   border: 1px solid var(--border-strong);
   border-radius: var(--radius-md);
-  box-shadow: 0 16px 40px rgba(2,11,28,0.18);
-  flex-direction: column;
-  overflow: hidden;
-  z-index: 999;
-}
-.t13-chat-header {
-  background: var(--navy-deep);
-  color: #FFFFFF;
-  padding: 0.85rem 1rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  font-size: 0.9rem;
-}
-.t13-chat-title { display: flex; align-items: center; gap: 0.5rem; }
-.t13-badge { background: #FFFFFF; color: var(--navy-deep); font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 0.72rem; padding: 0.1rem 0.35rem; border-radius: 4px; }
-.t13-chat-header button { background: none; border: none; color: #CBD5E1; font-size: 1rem; cursor: pointer; }
-.t13-messages {
-  flex: 1;
-  padding: 1rem;
-  overflow-y: auto;
-  display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
-  background: var(--bg-soft);
-}
-.t13-msg { padding: 0.65rem 0.85rem; border-radius: 10px; font-size: 0.84rem; line-height: 1.45; max-width: 88%; }
-.t13-msg.bot { background: #FFFFFF; color: var(--text-dark); border: 1px solid var(--border-light); align-self: flex-start; }
-.t13-msg.user { background: var(--navy-deep); color: #FFFFFF; align-self: flex-end; }
-.t13-wa-bar { padding: 0.55rem 1rem; background: #ECFDF5; border-top: 1px solid #A7F3D0; text-align: center; }
-.t13-wa-bar a { color: #047857; font-weight: 600; font-size: 0.82rem; text-decoration: none; }
-.t13-form { display: flex; border-top: 1px solid var(--border-light); background: #FFFFFF; }
-.t13-form input { flex: 1; border: none; padding: 0.8rem; font-size: 0.85rem; outline: none; font-family: inherit; }
-.t13-form button { background: none; border: none; color: var(--navy-deep); font-weight: 700; padding: 0 1rem; cursor: pointer; font-size: 1rem; }
-
-/* Animaciones de Navegación y Respuesta al Clic */
-@keyframes t13FadeIn {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-body {
-  animation: t13FadeIn 0.25s ease-out;
-  transition: opacity 0.18s ease, transform 0.18s ease;
-}
-
-body.t13-page-exit {
-  opacity: 0;
-  transform: translateY(-4px);
-}
-
-.nav-links a, .btn, .card, .quick-item {
-  transition: transform 0.14s ease, border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
-}
-
-.nav-links a:active, .btn:active, .card:active, .quick-item:active {
-  transform: scale(0.97);
-}
-
-.t13-fab:active { transform: scale(0.95); }
-.t13-chat-box { animation: t13FadeIn 0.2s ease-out; }
+  box-shadow:
