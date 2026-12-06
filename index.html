@@ -6,10 +6,13 @@
   <title>thirteen — Infraestructura Óptica, Insumos & Desarrollo Web</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23020B1C'/%3E%3Cg fill='%23FFFFFF'%3E%3Crect x='18' y='16' width='64' height='14'/%3E%3Crect x='30' y='30' width='14' height='54'/%3E%3Cpolygon points='51,37 77,37 84,44 84,54 78,60 84,66 84,77 77,84 51,84 51,71 70,71 70,65 58,65 58,55 70,55 70,49 51,49'/%3E%3C/g%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .product-media img { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; display: block; }
+    .hero-visual img { width: 100%; height: 270px; object-fit: cover; border-radius: 10px; display: block; }
+  </style>
 </head>
 <body>
 
-  <!-- Barra superior de utilidad -->
   <div class="topbar">
     <div class="topbar-inner">
       <span>Puerto Ordaz, Edo. Bolívar · Entregas inmediatas y soporte técnico en campo</span>
@@ -21,7 +24,6 @@
     </div>
   </div>
 
-  <!-- Navegación principal -->
   <header>
     <div class="nav-container">
       <a href="index.html" class="brand">
@@ -46,7 +48,6 @@
     </div>
   </header>
 
-  <!-- Banner Hero Panorámico -->
   <section class="hero-banner">
     <div class="hero-inner">
       <div>
@@ -60,8 +61,7 @@
       </div>
 
       <div class="hero-visual" id="hero-slot">
-        <img src="assets/hero-ftth.jpg" alt="Infraestructura FTTH Thirteen" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
-        <!-- Fallback SVG técnico estilo Ubiquiti si aún no subes hero-ftth.jpg -->
+        <img src="assets/fusion-caja.jpg" alt="Infraestructura FTTH Thirteen" onerror="this.style.display='none'; document.getElementById('hero-fallback').style.display='block';">
         <svg id="hero-fallback" style="display:none; width:100%; height:270px; padding:1.5rem;" viewBox="0 0 420 220" fill="none" xmlns="http://www.w3.org/2000/svg">
           <rect x="18" y="22" width="384" height="176" rx="10" stroke="rgba(255,255,255,0.16)" stroke-dasharray="4 4"/>
           <rect x="44" y="54" width="96" height="44" rx="6" fill="#0B2556" stroke="#60A5FA"/>
@@ -80,7 +80,6 @@
     </div>
   </section>
 
-  <!-- Tira de Categorías estilo FS.com -->
   <section class="category-strip">
     <div class="category-grid">
       <a href="insumos.html#fibra" class="cat-item">
@@ -116,7 +115,6 @@
     </div>
   </section>
 
-  <!-- Selección Destacada estilo Ubiquiti -->
   <main class="section">
     <div class="section-header">
       <div>
@@ -131,7 +129,7 @@
       <article class="product-card">
         <div>
           <div class="product-media">
-            <img src="assets/carrete-drop.jpg" alt="Carrete Fibra Óptica Drop" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <img src="assets/carrete-fibra.jpg" alt="Carrete Fibra Óptica Drop" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
             <svg style="display:none;" width="110" height="90" viewBox="0 0 110 90" fill="none">
               <circle cx="55" cy="45" r="30" stroke="#020B1C" stroke-width="3"/>
               <circle cx="55" cy="45" r="12" stroke="#006FFF" stroke-width="2.5"/>
@@ -149,7 +147,7 @@
       <article class="product-card">
         <div>
           <div class="product-media">
-            <img src="assets/conectores.jpg" alt="Conectores Rápidos SC/APC" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <img src="assets/conectores-sc.jpg" alt="Conectores Rápidos SC/APC" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
             <svg style="display:none;" width="110" height="90" viewBox="0 0 110 90" fill="none">
               <rect x="22" y="34" width="28" height="22" rx="3" fill="#10B981" fill-opacity="0.18" stroke="#047857" stroke-width="2.5"/>
               <rect x="50" y="39" width="38" height="12" rx="2" stroke="#020B1C" stroke-width="2.5"/>
@@ -166,7 +164,7 @@
       <article class="product-card">
         <div>
           <div class="product-media">
-            <img src="assets/medicion-campo.jpg" alt="Despliegue FTTH y MikroTik" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+            <img src="assets/power-meter.jpg" alt="Despliegue FTTH y MikroTik" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
             <svg style="display:none;" width="120" height="90" viewBox="0 0 120 90" fill="none">
               <rect x="20" y="22" width="80" height="46" rx="6" stroke="#020B1C" stroke-width="2.5"/>
               <text x="60" y="50" fill="#006FFF" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="14" text-anchor="middle">-16.30 dBm</text>
